@@ -1,6 +1,6 @@
 # [VulNyx](https://vulnyx.com/) – BrokenTusk Writeup
 
-<img width="676" height="436" alt="image" src="https://github.com/user-attachments/assets/2ec2eae1-f51f-41cc-8398-9a4d97d07be6" />
+<img width="680" height="429" alt="image" src="https://github.com/user-attachments/assets/a08a8d05-1e47-4665-9a57-81117e610ef7" />
 
 
 ---
