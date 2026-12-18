@@ -1,5 +1,7 @@
 # [VulNyx](https://vulnyx.com/) – Plex Writeup
 
+<img width="845" height="457" alt="image" src="https://github.com/user-attachments/assets/71096a7c-fad4-4661-8dd5-319012566cea" />
+
 ## 🔍 Key Vulnerabilities
 
 - SSH service running on a non-standard port.
